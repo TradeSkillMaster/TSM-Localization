@@ -1213,7 +1213,6 @@ L["The Base Group contains all ungrouped items in the game. Use the search and f
 L["The Dashboard now has an Activity feed showing your recent sales, purchases, expirations and cancellations."] = "El panel ahora muestra las ventas, compras, caducidades y cancelaciones recientes."
 L["The TSM Crafting UI can't be opened while in combat."] = "No se puede abrir la ventana de fabricación de TSM en combate."
 L["The TSM Task List UI will open when you leave combat."] = "The TSM Task List UI will open when you leave combat."
-L["The TradeSkillMaster_AppHelper addon is installed, but not enabled. TSM has enabled it and requires a reload."] = "TSM ha activado el addon TradeSkillMaster_AppHelper. Es necesario recargar."
 L["The alt realm selection will not take affect until you next log into the game or reload your UI."] = "El cambio de reino alternativo se aplicará al volver a entrar o recargar la interfaz."
 L["The amount of items to keep in your bag, or the minimum number of items to have before TSM will send items with this operation."] = "Cantidad que se conserva en las bolsas o cantidad mínima para que TSM envíe artículos con esta operación."
 L["The amount to undercut the lowest auction by when running a post scan. It's highly recommended to leave this at the default value."] = "Cuánto rebajar la subasta más barata al escanear para publicar. Se recomienda mantener el valor por defecto."
